@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* NAVBAR */
+.navbar,.about-body {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: white;
+    position: sticky;
+    top: 0;
+}
+body, .about-body {
+    background: #f9fafb;
+    color: #111;
+}
+.about-body{
+    gap: 32px;
+}
+
+.navbar a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* HERO */
+.hero,.about {
+    text-align: center;
+    padding: 100px 20px;
+}
+.hero span,header span {
+    color: #2563eb;
+}
+.about img{
+    border-radius: 32px;
+    object-fit: cover;
+    width:600px;
+    aspect-ratio: inherit;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 60px;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+}
+
+/* SKILLS */
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 15px;
+}
+
+.skill {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* PROJECTS */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* TIMELINE */
+.timeline .item {
+    margin-bottom: 20px;
+}
+
+/* CONTACT */
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+}
+
+input, textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+}
+i {
+    color: #2563eb;
+    margin-right: 8px;
+}
+
+nav a i {
+    margin-right: 6px;
+}
+
+.socials i {
+    font-size: 22px;
+    margin: 10px;
+    cursor: pointer;
+}
+.profile-image{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.on-primary{
+    color: #ffff;
+}
+.biography{
+    text-align: start;
+    align-items: start;
+    display: inline;
+    gap: 32px;
+}
