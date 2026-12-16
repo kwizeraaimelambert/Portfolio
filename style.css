@@ -275,8 +275,8 @@ img {
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 32px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
 }
 
 .skill-col {
@@ -295,31 +295,45 @@ img {
   border-bottom: 2px solid #e5e7eb;
 }
 
-.skill-item {
-  margin-bottom: 14px;
-}
-
-.skill-header {
+.skill-tags,
+.project-tags {
   display: flex;
-  justify-content: space-between;
-  font-size: 0.87rem;
-  color: #374151;
-  margin-bottom: 6px;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
-.skill-bar {
-  height: 6px;
-  background: #e5e7eb;
-  border-radius: 4px;
-  overflow: hidden;
+.project-tags {
+  margin-top: auto;
 }
 
-.skill-fill {
-  height: 100%;
-  border-radius: 4px;
-  background: #3b82f6;
-  width: 0;
-  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+.skill-tag {
+  display: inline-block;
+  padding: 5px 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #1d4ed8;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.project-thumb-icon {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: #fff;
+  font-size: 4rem;
+}
+
+.project-thumb-icon i {
+  transition: transform 0.35s;
+}
+
+.project-card:hover .project-thumb-icon i {
+  transform: scale(1.08);
 }
 
 

@@ -69,29 +69,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 
 
-function animateSkillBars(entries, observer) {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.querySelectorAll('.skill-fill').forEach((bar, i) => {
-        setTimeout(() => {
-          bar.style.width = bar.dataset.width + '%';
-        }, i * 100);
-      });
-      observer.unobserve(entry.target);
-    }
-  });
-}
-
-const skillObserver = new IntersectionObserver(animateSkillBars, {
-  threshold: 0.25
-});
-
-document.querySelectorAll('.skill-col').forEach(col => {
-  skillObserver.observe(col);
-});
-
-
-
 function addFadeObserver() {
   const fadeTargets = [
     '.about-inner',
